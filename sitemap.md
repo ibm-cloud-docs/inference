@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-11-23"
 
 
 keywords: instructlab, sitemap
@@ -187,7 +187,7 @@ subcollection: inference
 
 [Assigning access](/docs/inference?topic=inference-iam#iam)
 
-* [Assign user access to your resources](/docs/inference?topic=inference-iam#assign-access)
+* [Assigning access to {{site.data.keyword.short_name}} by using the console](/docs/inference?topic=inference-iam&interface=ui#assign-access)
 
     * [Assigning access to resources in the console](/docs/inference?topic=inference-iam&interface=ui#iam-include-access-resources-console)
 
@@ -195,9 +195,9 @@ subcollection: inference
 
     * [Assigning access to manage a resource group](/docs/inference?topic=inference-iam&interface=ui#iam-include-access-to-resource-group)
 
-    * [Assigning access to {{site.data.keyword.short_name}} by using the CLI](/docs/inference?topic=inference-iam&interface=cli#assign-access-cli)
+* [Assigning access to {{site.data.keyword.short_name}} by using the CLI](/docs/inference?topic=inference-iam&interface=cli#assign-access-cli)
 
-    * [Assigning user access to {{site.data.keyword.short_name}} by using the API](/docs/inference?topic=inference-iam&interface=api#assign-access-api)
+* [Assigning access to {{site.data.keyword.short_name}} by using the API](/docs/inference?topic=inference-iam&interface=api#assign-access-api)
 
     * [Assigning access to resources by using the API](/docs/inference?topic=inference-iam&interface=api#iam-include-access-resources-api)
 

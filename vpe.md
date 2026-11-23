@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-11-23"
 
 keywords: ai, vpe, virtual private endpoint, private endpoint, endpoint gateway, VPC, private network
 
@@ -86,13 +86,13 @@ To confirm that your VPC reaches {{site.data.keyword.instructlab_short}} over th
 
    The hostname must resolve to the reserved IP address of your endpoint gateway. If it resolves to a different address, see [Why doesn't the private hostname resolve to my endpoint gateway?](/docs/inference?topic=inference-troubleshoot-vpe-hostname).
 
-1. Send a request to the private endpoint. For example, list the models in your project. Replace `<project_id>` with your project ID and `<bearer_token>` with a valid bearer token. For more information, see [Authenticating to the API](/docs/inference?topic=inference-inf-auth).
+1. Send a request to the private endpoint. For example, list the models in your project. Replace `<project_id>` with your project ID and `<api_key_or_bearer_token>` with a valid API key or bearer token. For more information, see [Authenticating to the API](/docs/inference?topic=inference-inf-auth).
 
    
 
    ```sh
    curl -L 'https://private.us-east.rhai.ibm.com/v1/projects/<project_id>/inference/models' \
-   -H 'Accept: application/json' -H "Authorization: Bearer <bearer_token>"
+   -H 'Accept: application/json' -H "Authorization: Bearer <api_key_or_bearer_token>"
    ```
    {: pre}
 
@@ -121,7 +121,7 @@ The following example shows how to set the private base URL when you use the Ope
 ```python
 from openai import OpenAI
 client = OpenAI(
-  api_key="<bearer_token>",
+  api_key="<api_key_or_bearer_token>",
   base_url="https://private.us-east.rhai.ibm.com/v1/projects/<project_id>/inference",
 )
 

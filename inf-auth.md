@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-11-23"
 
 keywords: instructlab, ai, inference, authentication, bearer token, api key
 
@@ -31,7 +31,7 @@ Before you can make API calls to the {{site.data.keyword.instructlab_short}} ser
 ## Authenticating by using a bearer token
 {: #inf-auth-token}
 
-Bearer tokens ensure secure access to your project's inference capabilities and are generated from your {{site.data.keyword.cloud_notm}} API key. Bearer tokens expire after a set period, so they must be refreshed periodically.
+Bearer tokens ensure secure access to your project's inference capabilities and are generated either from a service ID API key or a user API key. Bearer tokens expire after a set period, so they must be refreshed periodically.
 
 The following example shows how to retrieve a bearer token.
 

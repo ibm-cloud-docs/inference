@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-11-23"
 
 keywords: instructlab, ai, inference, chat completions, chatting
 
@@ -98,7 +98,7 @@ The following example shows how to generate a chat completion. For a complete li
 
 
 ```bash
-curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/completions -H "Content-Type: application/json" -H "Authorization: Bearer <bearer_token>" -d '{
+curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/completions -H "Content-Type: application/json" -H "Authorization: Bearer <api_key_or_bearer_token>" -d '{
  "model": "granite-4-0-h-small",
  "messages": [
    {
@@ -118,7 +118,7 @@ curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/comple
 ```python
 from openai import OpenAI
 client = OpenAI(
-  api_key="<bearer_token>",
+  api_key="<api_key_or_bearer_token>",
   base_url="https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference",
 )
 
@@ -150,7 +150,7 @@ The following example shows how to get a chat completion by its ID. For a comple
 
 ```bash
 curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/completions/<completion_id>' \
--H 'Accept: application/json' -H "Authorization: Bearer <bearer_token>"
+-H 'Accept: application/json' -H "Authorization: Bearer <api_key_or_bearer_token>"
 ```
 {: codeblock}
 {: curl}
@@ -158,7 +158,7 @@ curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/co
 ```python
 from openai import OpenAI
 client = OpenAI(
-  api_key="<bearer_token>",
+  api_key="<api_key_or_bearer_token>",
   base_url="https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference",
 )
 
@@ -182,7 +182,7 @@ The following example shows how to list chat completions. For a complete list of
 
 ```sh
 curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/completions' \
--H 'Accept: application/json' -H "Authorization: Bearer <bearer_token>"
+-H 'Accept: application/json' -H "Authorization: Bearer <api_key_or_bearer_token>"
 ```
 {: codeblock}
 {: curl}
@@ -190,7 +190,7 @@ curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/co
 ```python
 from openai import OpenAI
 client = OpenAI(
-  api_key="<bearer_token>",
+  api_key="<api_key_or_bearer_token>",
   base_url="https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference",
 )
 
@@ -214,7 +214,7 @@ The following example shows how to delete a chat completion. For a complete list
 
 ```bash
 curl -X DELETE https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/completions/<completion_id> \
--H "Content-Type: application/json" -H "Authorization: Bearer <bearer_token>"
+-H "Content-Type: application/json" -H "Authorization: Bearer <api_key_or_bearer_token>"
 ```
 {: codeblock}
 {: curl}
@@ -222,7 +222,7 @@ curl -X DELETE https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/c
 ```python
 from openai import OpenAI
 client = OpenAI(
-  api_key="<bearer_token>",
+  api_key="<api_key_or_bearer_token>",
   base_url="https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference",
 )
 

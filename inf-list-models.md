@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-11-23"
 
 keywords: instructlab, ai, inference, models, list models
 
@@ -75,7 +75,7 @@ The following example shows how to list models. For a complete list of the avail
 
 ```bash
 curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/models' \
--H 'Accept: application/json' -H "Authorization: Bearer <bearer_token>"
+-H 'Accept: application/json' -H "Authorization: Bearer <api_key_or_bearer_token>"
 ```
 {: codeblock}
 {: curl}
@@ -83,7 +83,7 @@ curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/models'
 ```python
 from openai import OpenAI
 client = OpenAI(
-  api_key="<bearer_token>",
+  api_key="<api_key_or_bearer_token>",
   base_url="https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference",
 )
 
@@ -110,7 +110,7 @@ The following example shows how to get a model by ID. For a complete list of the
 
 ```bash
 curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/models/<model>' \
--H 'Accept: application/json' -H "Authorization: Bearer <bearer_token>"
+-H 'Accept: application/json' -H "Authorization: Bearer <api_key_or_bearer_token>"
 ```
 {: codeblock}
 {: curl}
@@ -118,7 +118,7 @@ curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/models/
 ```python
 from openai import OpenAI
 client = OpenAI(
-  api_key="<bearer_token>",
+  api_key="<api_key_or_bearer_token>",
   base_url="https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference",
 )
 

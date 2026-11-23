@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-11-23"
 
 keywords: instructlab, ai, inference, embeddings, vectors
 
@@ -95,7 +95,7 @@ Use the embeddings API to convert one or more text inputs into vector representa
 ```bash
 curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/embeddings \
   -H "Content-Type: application/json" \
-  -H "Authorization: Bearer <bearer_token>" \
+  -H "Authorization: Bearer <api_key_or_bearer_token>" \
   -d '{
     "model": "granite-embedding-278m-multilingual",
     "input": [
@@ -111,7 +111,7 @@ curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/embeddings 
 ```python
 from openai import OpenAI
 client = OpenAI(
-  api_key="<bearer_token>",
+  api_key="<api_key_or_bearer_token>",
   base_url="https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference",
 )
 

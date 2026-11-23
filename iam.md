@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-11-23"
 
 keywords: iam, access, add users, instructlab
 
@@ -25,12 +25,11 @@ Make sure you also have the Viewer role for the resource groups you want to use.
 
 IAM access policies enable access at different levels. Some options include the following:
 
-
-- Giving Reader or Writer access to a specific project.
-- Giving Reader or Writer access to a specific resource group that contains many projects.
-- Giving Reader or Writer access to the entire account that contains many resource groups with many projects.
-- Giving Viewer access to the {{site.data.keyword.short_name}} project(s) within a resource group and the account level.
-- Giving creation access to create {{site.data.keyword.short_name}} project(s) within a resource group and the account level.
+- Giving Reader or Writer access to a specific {{site.data.keyword.short_name}} project.
+- Giving Reader or Writer access to a specific resource group that contains many {{site.data.keyword.short_name}} projects.
+- Giving Reader or Writer access to the entire account that contains many resource groups with many {{site.data.keyword.short_name}} projects.
+- Giving Viewer access to see the {{site.data.keyword.short_name}} projects within a resource group.
+- Giving Editor access to create {{site.data.keyword.short_name}} projects.
 
 If a specific role and its actions don't fit the use case that you're looking to address, you can [create a custom role](/docs/iam?topic=iam-custom-roles&interface=ui#custom-access-roles) and pick the actions to include.
 {: tip}
@@ -39,20 +38,18 @@ Review the following tables that outline what types of tasks each role allows fo
 
 {{_include-segments/actions.md}}
 
-## Assign user access to your resources
+## Assigning access to {{site.data.keyword.short_name}} by using the console
 {: #assign-access}
+{: ui}
 
 You can control which users (or groups of users) in your account access your {{site.data.keyword.instructlab_short}} resources. Follow these steps to assign access in the console.
 
-For more details on how you can assign access, such steps to use the CLI or different ways you can scope access to {{site.data.keyword.instructlab_short}}, see [Managing IAM access for {{site.data.keyword.instructlab_short}}](/docs/inference?topic=inference-iam&interface=ui#iam-include-access-resources-console){: external}.
-{: note}
-
 There are two common ways to assign access:
 
-Access policies per user.
+Access policies per user
 :   You can manage access policies per user from the **Manage** > **Access (IAM)** > **Users** page in the console. For information about the steps to assign IAM access, see [Managing access to resources in the console](/docs/iam?topic=iam-assign-access-resources&interface=ui#access-resources-console).
 
-Access groups.
+Access groups
 :   Access groups are used to streamline access management by assigning access to a group once, then you can add or remove users as needed from the group to control their access. You manage access groups and their access from the **Manage** > **Access (IAM)** > **Access groups** page in the console. For more information, see [Assigning access to a group in the console](/docs/iam?topic=iam-groups&interface=ui#access_ag).
 
 {{../iam/iam-mng-access.md#access-resources-console}}
@@ -61,37 +58,49 @@ Access groups.
 
 {{../iam/iam-mng-access.md#access-to-resource-group}}
 
-
-### Assigning access to {{site.data.keyword.short_name}} by using the CLI
+## Assigning access to {{site.data.keyword.short_name}} by using the CLI
 {: #assign-access-cli}
 {: cli}
 
-For step-by-step instructions for assigning, removing, and reviewing access, see [Assigning access to resources by using the CLI](/docs/iam?topic=iam-assign-access-resources&interface=ui#access-resources-cli). The following example shows a command for assigning the `Writer` role for `instructlab`:
+You can control which users or access groups in your account can access your {{site.data.keyword.instructlab_short}} resources.
 
-Use `instructlab` for the service name. To find the role IDs, run the `ibmcloud iam roles` command. Also, use quotations around role names that are more than one word. For example `"Service Configuration Reader"`.
+There are two common ways to assign access:
+
+Access policies per user
+:   You can assign access policies to individual users.
+
+Access groups
+:   Access groups are used to streamline access management by assigning access to a group once, then you can add or remove users as needed from the group to control their access.
+
+For step-by-step instructions for assigning, removing, and reviewing access, see [Assigning access to resources by using the CLI](/docs/iam?topic=iam-assign-access-resources&interface=ui#access-resources-cli).
+
+Use `instructlab` for the service name. To find the role IDs, run the `ibmcloud iam roles` command. Also, use quotations around role names that are more than one word. For example, `"Service Configuration Reader"`.
+
+To assign access to a service ID instead of a user, use `service-policy-create` instead of `user-policy-create`. Replace the user email address with the service ID name or UUID.
 {: tip}
 
-Example command to give a user the Viewer role for a specific {{site.data.keyword.short_name}} project in the account.
+Example command to give a user the Writer role for a specific {{site.data.keyword.short_name}} project in the account.
 
 ```sh
-ibmcloud iam user-policy-create name@example.com --roles Viewer --service-name instructlab --attributes "projectId=1b111111-1ef1-11f1-1111-111bae11111a"
+ibmcloud iam user-policy-create name@example.com --roles Writer --service-name instructlab --attributes "serviceInstance=<service_instance_id>"
 ```
 {: pre}
-
-Example command to give a user the Key Manager role for a specific {{site.data.keyword.short_name}} project in the account.
-
-```sh
-ibmcloud iam user-policy-create name@email.com --roles "Key Manager" --service-name instructlab
-```
 
 Example command to give a user the Writer role for all {{site.data.keyword.short_name}} projects in the account.
 
 ```sh
-ibmcloud iam user-policy-create USER@EXAMPLE.COM --service-name instructlab --roles Writer
+ibmcloud iam user-policy-create name@example.com --roles Writer --service-name instructlab
 ```
 {: pre}
 
-Example command to assign the Administrator role for all instances of {{site.data.keyword.short_name}} service in the account.
+Example command to give a user the Editor role for a specific {{site.data.keyword.short_name}} project in the account.
+
+```sh
+ibmcloud iam user-policy-create name@example.com --roles Editor --service-name instructlab --attributes "serviceInstance=<service_instance_id>"
+```
+{: pre}
+
+Example command to assign the Administrator role for all {{site.data.keyword.short_name}} projects in the account.
 
 ```sh
 ibmcloud iam user-policy-create name@example.com --roles Administrator --service-name instructlab
@@ -105,24 +114,31 @@ ibmcloud iam user-policy-create name@example.com --roles Viewer --resource-type 
 ```
 {: pre}
 
-Example command to assign the Viewer role to all users in a specific resource group.
+Example command to assign the Viewer role to a specific resource group.
 
 ```sh
-ibmcloud iam user-policy-create name@example.com --roles Viewer --resource-type resource-group
+ibmcloud iam user-policy-create name@example.com --roles Viewer --resource-type resource-group --resource RESOURCE_GROUP_ID
 ```
 {: pre}
 
-Example command to get a resource group the Administrator role.
+Example command to give the service ID `test` the Administrator role for the members of the resource group `sample-resource-group`.
 
 ```sh
 ibmcloud iam service-policy-create test --roles Administrator --resource-group-name sample-resource-group
 ```
 {: pre}
 
-
-### Assigning user access to {{site.data.keyword.short_name}} by using the API
+## Assigning access to {{site.data.keyword.short_name}} by using the API
 {: #assign-access-api}
 {: api}
+
+There are two common ways to assign access:
+
+Access policies per user
+:   You can assign access policies to individual users.
+
+Access groups
+:   Access groups are used to streamline access management by assigning access to a group once, then you can add or remove users as needed from the group to control their access.
 
 For step-by-step instructions for assigning, removing, and reviewing access, see [Assigning access to resources by using the API](/docs/iam?topic=iam-assign-access-resources&interface=api) or the [Create a policy API docs](/docs/apis/iam-policy-management#create-policy). Role cloud resource names (CRN) in the following table are used to assign access with the API.
 
@@ -181,9 +197,6 @@ curl -X POST 'https://iam.cloud.ibm.com/v1/policies' -H 'Authorization: Bearer $
 ```
 {: curl}
 {: codeblock}
-
-
-
 
 {{../iam/iam-mng-access.md#access-resources-api}}
 

@@ -65,15 +65,7 @@ Access groups
 {: #assign-access-cli}
 {: cli}
 
-### Before you begin
-{: #assign-access-cli-prereq}
-
-Download and install the [{{site.data.keyword.cloud_notm}} CLI](/docs/cli?topic=cli-getting-started).
-
-### Access options
-{: #assigning-access}
-
-You can control which users or access groups in your account can access your {{site.data.keyword.instructlab_short}} resources.
+To assign access by using the CLI, first download and install the [{{site.data.keyword.cloud_notm}} CLI](/docs/cli?topic=cli-getting-started). Then, use the `ibmcloud iam` commands to create access policies for service IDs and users.
 
 There are two common ways to assign access:
 

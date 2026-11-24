@@ -193,7 +193,7 @@ subcollection: inference
 
 * [Creating a service ID and API key by using the CLI](/docs/inference?topic=inference-inf-create-api-key&interface=cli#inf-create-api-key-cli-steps)
 
-* [Creating a service ID API key by using the API](/docs/inference?topic=inference-inf-create-api-key&interface=api#inf-create-api-key-api)
+* [Creating a service ID and API key by using the API](/docs/inference?topic=inference-inf-create-api-key&interface=api#inf-create-api-key-api)
 
 * [Next steps](/docs/inference?topic=inference-inf-create-api-key&interface=api#inf-create-api-key-next-steps)
 
@@ -208,10 +208,6 @@ subcollection: inference
     * [Assigning access to manage a resource group](/docs/inference?topic=inference-iam&interface=ui#iam-include-access-to-resource-group)
 
 * [Assigning access by using the CLI](/docs/inference?topic=inference-iam&interface=cli#assign-access-cli)
-
-    * [Before you begin](/docs/inference?topic=inference-iam&interface=cli#assign-access-cli-prereq)
-
-    * [Access options](/docs/inference?topic=inference-iam&interface=cli#assigning-access)
 
     * [Example commands for service IDs](/docs/inference?topic=inference-iam&interface=cli#example-commands-service-ids)
 

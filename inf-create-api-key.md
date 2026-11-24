@@ -13,7 +13,7 @@ subcollection: inference
 {{site.data.keyword.attribute-definition-list}}
 
 
-# Creating a service ID API key for {{site.data.keyword.instructlab_short}}
+# Creating a service ID and API key for {{site.data.keyword.instructlab_short}}
 {: #inf-create-api-key}
 
 API keys authenticate requests to the {{site.data.keyword.instructlab_short}} API. Using a service ID API key is recommended to manage and delegate access permissions.
@@ -149,7 +149,7 @@ Now that your service ID has access to your project, create a service ID API key
    ```
    {: pre}
 
-## Creating a service ID API key by using the API
+## Creating a service ID and API key by using the API
 {: #inf-create-api-key-api}
 {: api}
 

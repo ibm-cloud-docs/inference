@@ -2,9 +2,9 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-11-24"
 
-keywords: instructlab, inference, chat completions
+keywords: inference, chat completions
 
 subcollection: inference
 
@@ -39,7 +39,7 @@ In this tutorial, you'll do the following tasks:
 * Set up your {{site.data.keyword.cloud_notm}} account and project.
 * Authenticate to the inference API.
 * Generate your first chat completion with a foundation model.
-* Learn about next steps for customizing models with your own data.
+* Learn about next steps, including how to ground model responses in your own data with embeddings.
 
 ## Before you begin
 {: #prereqs}
@@ -152,7 +152,7 @@ curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/comple
     "messages": [
       {
         "role": "developer",
-        "content": "You are a helpful assistant"
+        "content": "You are a helpful assistant."
       },
       {
         "role": "user",
@@ -214,8 +214,10 @@ Now that you've successfully started using inference, here's what you can do nex
 ### Continue with inference
 {: #continue-inference}
 
-* [Learn more about inference](/docs/inference?topic=inference-inf-chat-completions&interface=ui) to discover advanced features like streaming responses, adjusting model parameters, and managing conversation history.
+* [Learn more about chat completions](/docs/inference?topic=inference-inf-chat-completions&interface=ui) to experiment in the console playground and to create, retrieve, list, and delete chat completions by using the API or SDKs.
+
+* [Learn how to use embeddings](/docs/inference?topic=inference-embeddings-rag) to build a retrieval-augmented generation (RAG) pipeline that grounds chat model responses in your own knowledge base.
+
+* [Learn more about listing models](/docs/inference?topic=inference-inf-list-models&interface=ui) to view the models that are available in your project and get details about a specific model.
 
 * Explore the [OpenAI Chat Completion API](https://developers.openai.com/api/reference/resources/chat){: external} documentation for complete API reference.
-
-* Integrate inference into your applications using the Python SDK or other programming languages.

@@ -2,9 +2,9 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-23"
+lastupdated: "2026-11-24"
 
-keywords: instructlab, ai, inference, models, list models
+keywords: ai, inference, models, list models
 
 subcollection: inference
 
@@ -27,7 +27,7 @@ Discover which foundation models are accessible in your project and understand t
 
 * Create [a {{site.data.keyword.instructlab_short}} project](/docs/inference?topic=inference-project).
 
-* Make sure that you have the Writer role or greater on the {{site.data.keyword.instructlab_short}} service. For more information, see [Managing IAM access](/docs/inference?topic=inference-iam&interface=ui).
+* Make sure that you have the Reader role or greater on the {{site.data.keyword.instructlab_short}} service. For more information, see [Managing IAM access](/docs/inference?topic=inference-iam&interface=ui).
 
 ## Before you begin
 {: #inf-list-models-prereqs-api}
@@ -37,9 +37,9 @@ Discover which foundation models are accessible in your project and understand t
 
 * Create [a {{site.data.keyword.instructlab_short}} project](/docs/inference?topic=inference-project).
 
-* Make sure that you have the Writer role or greater on the {{site.data.keyword.instructlab_short}} service. For more information, see [Managing IAM access](/docs/inference?topic=inference-iam&interface=ui).
+* Make sure that the API key that you are using to authenticate has the Reader role or greater on the {{site.data.keyword.instructlab_short}} service. For more information, see [Managing IAM access](/docs/inference?topic=inference-iam).
 
-* [Authenticate to the API](/docs/inference?topic=inference-inf-auth).
+* Learn how to [authenticate to the API](/docs/inference?topic=inference-inf-auth).
 
 * Get your API endpoint. All API requests use the following base URL format:
 
@@ -57,13 +57,17 @@ Discover which foundation models are accessible in your project and understand t
 {: #inf-list-models-ui}
 {: ui}
 
-The console provides an interactive playground where you can experiment with different models, test prompts, and refine your AI interactions before integrating them into your applications.
-
-The playground does not support embeddings. Use the API to [create embeddings](/docs/inference?topic=inference-inf-create-embeddings).
-{: note}
-
 1. In the console, open the [{{site.data.keyword.instructlab_short}} service](/inference/overview){: external}.
 1. Click **Model catalog** to explore the available models.
+
+The models that appear in a project might differ from the models that are listed on the {{site.data.keyword.instructlab_short}} service page.
+{: note}
+
+To check the models that are available in a project:
+
+1. In the console, open the [{{site.data.keyword.instructlab_short}} projects](/inference/projects){: external} page.
+1. Select a project.
+1. Click **Model catalog**.
 
 ## Listing models by using the API
 {: #inf-list-models-api}

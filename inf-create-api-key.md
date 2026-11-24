@@ -100,16 +100,21 @@ Now that your service ID has access to your project, create a service ID API key
    ```
    {: pre}
 
-1. Assign an access policy to the service ID.
-
-   To assign the policy to a specific {{site.data.keyword.short_name}} project, you need the project's service instance ID. To get the ID, run the following command, where `<service_instance_name>` is the name of your {{site.data.keyword.short_name}} project:
+1. To assign the policy to a specific {{site.data.keyword.short_name}} project, you need the project's service instance ID. To get the ID, run the following command, where `<service_instance_name>` is the name of your {{site.data.keyword.short_name}} project:
 
    ```sh
    ibmcloud resource service-instance <service_instance_name> --id
    ```
    {: pre}
 
-   To list your service instances and their names, run `ibmcloud resource service-instances --service-name instructlab`.
+   To list your service instances and their names, run the following command:
+
+   ```sh
+   ibmcloud resource service-instances --service-name instructlab
+   ```
+   {: pre}
+
+1. Assign an access policy to the service ID.
 
    Example command to assign the Writer service access role to the service ID `sample-sid` for a specific {{site.data.keyword.short_name}} project in the account. Replace `<service_instance_id>` with the ID from the previous command:
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-11-25"
 
 keywords: ai, project
 
@@ -75,14 +75,14 @@ After your project is created, the project details page is shown.
 1. If you have more than one account, you are prompted to select which account to use. Follow the prompts or use the target command to select your {{site.data.keyword.cloud_notm}} account.
 
     ```sh
-    ibmcloud target -c <account_id>
+    ibmcloud target -c ACCOUNT_ID
     ```
     {: pre}
 
 1. Target a resource group for the project.
 
     ```sh
-    ibmcloud target -g <resource_group>
+    ibmcloud target -g RESOURCE_GROUP
     ```
     {: pre}
 

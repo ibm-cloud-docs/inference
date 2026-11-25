@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-11-25"
 
 keywords: ai, inference, authentication, service ID, API key
 
@@ -100,10 +100,10 @@ Now that your service ID has access to your project, create a service ID API key
    ```
    {: pre}
 
-1. To assign the policy to a specific {{site.data.keyword.short_name}} project, you need the project's service instance ID. To get the ID, run the following command, where `<service_instance_name>` is the name of your {{site.data.keyword.short_name}} project:
+1. To assign the policy to a specific {{site.data.keyword.short_name}} project, you need the project's service instance ID. To get the ID, run the following command, where `SERVICE_INSTANCE_NAME` is the name of your {{site.data.keyword.short_name}} project:
 
    ```sh
-   ibmcloud resource service-instance <service_instance_name> --id
+   ibmcloud resource service-instance SERVICE_INSTANCE_NAME --id
    ```
    {: pre}
 
@@ -116,10 +116,10 @@ Now that your service ID has access to your project, create a service ID API key
 
 1. Assign an access policy to the service ID.
 
-   Example command to assign the Writer service access role to the service ID `sample-sid` for a specific {{site.data.keyword.short_name}} project in the account. Replace `<service_instance_id>` with the ID from the previous command:
+   Example command to assign the Writer service access role to the service ID `sample-sid` for a specific {{site.data.keyword.short_name}} project in the account. Replace `SERVICE_INSTANCE_ID` with the ID from the previous command:
 
    ```sh
-   ibmcloud iam service-policy-create sample-sid --roles Writer --service-name instructlab --attributes "serviceInstance=<service_instance_id>"
+   ibmcloud iam service-policy-create sample-sid --roles Writer --service-name instructlab --attributes "serviceInstance=SERVICE_INSTANCE_ID"
    ```
    {: pre}
 
@@ -143,7 +143,7 @@ Now that your service ID has access to your project, create a service ID API key
    To save the API key directly to a file when it is created, use the `--file` option:
 
    ```sh
-   ibmcloud iam service-api-key-create sample-sid-key sample-sid --file <file_path>
+   ibmcloud iam service-api-key-create sample-sid-key sample-sid --file FILE_PATH
    ```
    {: pre}
 

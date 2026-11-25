@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-11-25"
 
 keywords: ai, inference, authentication, bearer token, api key
 
@@ -46,6 +46,8 @@ curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/models \
 
 
 
+Replace `<project_id>` with your project ID and `<api_key>` with your API key.
+
 You can authenticate with an API key by using either a service ID API key or a user API key.
 
 ### Authenticating by using a service ID API key
@@ -66,9 +68,11 @@ Bearer tokens ensure secure access to your project's inference capabilities and 
 The following example shows how to retrieve a bearer token.
 
 ```bash
-curl -X POST "https://iam.cloud.ibm.com/identity/token" --header "Content-Type: application/x-www-form-urlencoded" --header "Accept: application/json" --data-urlencode "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data-urlencode "apikey=<IBM_CLOUD_API_KEY>"
+curl -X POST "https://iam.cloud.ibm.com/identity/token" --header "Content-Type: application/x-www-form-urlencoded" --header "Accept: application/json" --data-urlencode "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data-urlencode "apikey=<ibm_cloud_api_key>"
 ```
 {: pre}
+
+Replace `<ibm_cloud_api_key>` with your service ID API key or user API key.
 
 The bearer token is the `access_token` in the response. These tokens have an expiration date and must be periodically refreshed.
 

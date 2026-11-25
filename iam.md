@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-11-25"
 
 keywords: iam, access, roles, add users, service id, api key
 
@@ -84,7 +84,7 @@ Use `instructlab` for the service name.
 Example command to give service ID `test` the Writer role for a specific {{site.data.keyword.short_name}} project in the account.
 
 ```sh
-ibmcloud iam service-policy-create test --roles Writer --service-name instructlab --attributes "serviceInstance=<service_instance_id>"
+ibmcloud iam service-policy-create test --roles Writer --service-name instructlab --attributes "serviceInstance=SERVICE_INSTANCE_ID"
 ```
 {: pre}
 
@@ -111,14 +111,14 @@ ibmcloud iam user-policy-create name@example.com --roles Viewer --resource-type 
 Example command to assign user `name@example.com` the Viewer role to a specific resource group.
 
 ```sh
-ibmcloud iam user-policy-create name@example.com --roles Viewer --resource-type resource-group --resource <resource_group_id>
+ibmcloud iam user-policy-create name@example.com --roles Viewer --resource-type resource-group --resource RESOURCE_GROUP_ID
 ```
 {: pre}
 
 Example command to assign user `name@example.com` the Editor role for a specific {{site.data.keyword.short_name}} project in the account.
 
 ```sh
-ibmcloud iam user-policy-create name@example.com --roles Editor --service-name instructlab --attributes "serviceInstance=<service_instance_id>"
+ibmcloud iam user-policy-create name@example.com --roles Editor --service-name instructlab --attributes "serviceInstance=SERVICE_INSTANCE_ID"
 ```
 {: pre}
 

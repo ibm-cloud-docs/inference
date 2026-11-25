@@ -2,9 +2,9 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-09-25"
+lastupdated: "2026-11-24"
 
-keywords: instructlab
+keywords: inference
 
 subcollection: inference
 
@@ -23,7 +23,7 @@ Review this page for general information about {{site.data.keyword.instructlab_s
 ## {{site.data.keyword.instructlab_short}} recommended and supported versions
 {: #ilab-service-version}
 
-{{site.data.keyword.instructlab_short}} offers the following versions that can be ordered today or are coming soon if their General Availability (GA) date is in the future. We include an End of Support (EOS) date too, where this is known. To help you plan for the future, we aim to provide up to 12 month's notice of a version going to End of Support (EOS), though the actual time between notification and our EOS date will depend on EOS notice provided by third party vendors or open source communities. {{site.data.keyword.cloud_notm}} will not provide third party software or services that are not supported by the third party.
+{{site.data.keyword.instructlab_short}} offers the following versions that can be ordered today or are coming soon if their General Availability (GA) date is in the future. We include an End of Support (EOS) date too, where this is known. To help you plan for the future, we aim to provide up to 12 months notice of a version going to End of Support (EOS), though the actual time between notification and our EOS date will depend on EOS notice provided by third party vendors or open source communities. {{site.data.keyword.cloud_notm}} will not provide third party software or services that are not supported by the third party.
 
 | Feature | Version | GA date | EOS procedure |
 |----|----|----|----|

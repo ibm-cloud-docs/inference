@@ -33,6 +33,8 @@ toc:
           topics:
           - topic: project.md
             navtitle: Creating an Inference project
+          - topic: inf-create-api-key.md
+            navtitle: Creating a service ID API key
           - topic: iam.md
             navtitle: Assigning access
           - topic: event-notifications.md

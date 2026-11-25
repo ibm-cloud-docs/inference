@@ -1,9 +1,9 @@
 {
   "version": 2,
   "title": "Red Hat AI Inference on IBM Cloud",
-  "introduction": "Get ready to dive into AI! Inference is an open source project from IBM and Red Hat to be a cost-effective entry point into the world of machine learning.",
-  "product_page": "https://www.ibm.com/products/cloud/redhat",
-  "console_page": "/catalog/services/instructlab",
+  "introduction": "Build AI-powered applications faster with Red Hat AI Inference on IBM Cloud, a fully managed, pay-per-token service that lets you run production-ready AI models with built-in enterprise security, compliance, and cost controls without the operational overhead.",
+  "product_page": "https://www.ibm.com/products/redhat-ai",
+  "console_page": "/inference",
   "section_topics": {
     "links": [
       {
@@ -13,6 +13,10 @@
       {
         "title": "Working with chat completions",
         "href": "/docs/inference?topic=inference-inf-chat-completions&interface=ui"
+      },
+      {
+        "title": "Creating embeddings",
+        "href": "/docs/inference?topic=inference-inf-create-embeddings"
       },
       {
         "title": "Lifecycle policy",
@@ -26,15 +30,15 @@
   },
   "section_highlights": [
     {
-      "title": "What is AI?",
-      "description": "If you're new to AI solutions, learn the basic concepts.",
-      "href": "https://www.ibm.com/think/topics/artificial-intelligence",
+      "title": "What is AI Inference?",
+      "description": "Learn how trained models serve predictions using distributed GPU parallelism.",
+      "href": "https://www.ibm.com/think/topics/ai-inference",
       "type": "training"
     },
     {
-      "title": "Red Hat: What is InstructLab?",
-      "description": "Learn about InstructLab as an AI solution.",
-      "href": "https://www.redhat.com/en/topics/ai/what-is-instructlab",
+      "title": "What Is Open Source AI?",
+      "description": "Learn about open-weight models, licensing, customization benefits, and enterprise security guardrails.",
+      "href": "https://www.ibm.com/think/topics/open-source-ai",
       "type": "training"
     }
   ],

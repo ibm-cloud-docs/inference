@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-11-24"
 
 keywords: litellm, openai, api translation, proxy
 
@@ -28,13 +28,13 @@ Before you can set up a model gateway with LiteLLM proxy, make sure that you com
 
 * Create a Pay-As-You-Go or Subscription {{site.data.keyword.cloud_notm}} account. Trial accounts are not supported. For more information or to upgrade your account, see [Account types](/docs/account?topic=account-accounts-types).
 
-* Create [a {{site.data.keyword.instructlab_short}} project](/docs/inference?topic=inference-project){: external}.
+* Create [a {{site.data.keyword.instructlab_short}} project](/docs/inference?topic=inference-project).
 
 * Find your project ID. Go to [{{site.data.keyword.instructlab_short}} projects](/inference/projects){: external} and open the project.
+* Create a [service ID API key](/docs/inference?topic=inference-inf-create-api-key) to authenticate your requests. For other authentication options, see [authenticating to the API](/docs/inference?topic=inference-inf-auth).
 
-* Make sure that you have the Writer role or greater on the {{site.data.keyword.instructlab_short}} service. For more information, see [Managing IAM access](/docs/inference?topic=inference-iam&interface=ui).
+* Make sure that the API key that you are using to authenticate has the Writer role or greater on the {{site.data.keyword.instructlab_short}} service to run inference with models or to create embeddings. For more information, see [Managing IAM access](/docs/inference?topic=inference-iam).
 
-* Create a [service ID API key](/docs/inference?topic=inference-getting-started&interface=api#create-service-id) to authenticate your requests. For other authentication options, see [authenticating to the API](/docs/inference?topic=inference-inf-auth).
 
 * Install `uv`, a Python package manager. For example, on macOS you can install it with Homebrew:
 

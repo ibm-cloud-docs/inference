@@ -2,9 +2,9 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-23"
+lastupdated: "2026-11-24"
 
-keywords: instructlab, ai, inference, embeddings, vectors
+keywords: ai, inference, embeddings, vectors
 
 subcollection: inference
 
@@ -27,9 +27,9 @@ Embeddings convert text into numerical vectors that capture semantic meaning, en
 
 * Create [a {{site.data.keyword.instructlab_short}} project](/docs/inference?topic=inference-project).
 
-* Make sure that you have the Writer role or greater on the {{site.data.keyword.instructlab_short}} service. For more information, see [Managing IAM access](/docs/inference?topic=inference-iam&interface=ui).
+* Make sure that the API key that you are using to authenticate has the Writer role or greater on the {{site.data.keyword.instructlab_short}} service. For more information, see [Managing IAM access](/docs/inference?topic=inference-iam).
 
-* [Authenticate to the API](/docs/inference?topic=inference-inf-auth).
+* Learn how to [authenticate to the API](/docs/inference?topic=inference-inf-auth).
 
 * Get your API endpoint. All API requests use the following base URL format:
 
@@ -111,12 +111,12 @@ curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/embeddings 
 ```python
 from openai import OpenAI
 client = OpenAI(
-  api_key="<api_key_or_bearer_token>",
-  base_url="https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference",
+    api_key="<api_key_or_bearer_token>",
+    base_url="https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference",
 )
 
 response = client.embeddings.create(
-  model="granite-embedding-278m-multilingual",
+    model="granite-embedding-278m-multilingual",
     input=[
         "Manage your projects from the IBM Cloud console.",
         "Use the API to automate workflows and integrate AI into your applications.",

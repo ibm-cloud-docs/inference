@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-11-25"
 
 keywords: ai, embeddings, text embeddings, rag, retrieval-augmented generation, vector store, cosine similarity, chat completions
 
@@ -37,7 +37,7 @@ For more information about embeddings use cases, such as search, clustering, and
 
 In this tutorial, you complete the following tasks:
 
-* Authenticate to the {{site.data.keyword.instructlab_short}} API.
+* Authenticate to the {{site.data.keyword.instructlab_short}} API by using an API key.
 * Embed a knowledge base using the `granite-embedding-278m-multilingual` model.
 * Store embeddings in an in-memory vector index and search it with cosine similarity.
 * Query the `gpt-oss-120b` chat model both without and with retrieved context to see the improvement in accuracy firsthand.
@@ -74,116 +74,38 @@ Make sure you have the following:
 {: #embeddings-rag-auth}
 {: step}
 
-Before you can call the {{site.data.keyword.instructlab_short}} API, you need to authenticate your requests using a service ID and API key. If you already completed [the getting started tutorial](/docs/inference?topic=inference-getting-started), you can reuse the service ID and API key you created there and skip to [Get your project ID and endpoint](#embeddings-rag-project-id).
+Requests to the {{site.data.keyword.instructlab_short}} API are authenticated with an {{site.data.keyword.cloud_notm}} API key.
 
-### Create a service ID and assign access
-{: #embeddings-rag-create-service-id}
+1. If you don't have an API key yet, create one. For more information, see [Creating a service ID API key](/docs/inference?topic=inference-inf-create-api-key).
 
-A service ID is a useful way to control and distribute access to {{site.data.keyword.instructlab_short}} projects. Create the service ID, then assign it access to your project.
+1. Copy the API key and save it for the next step.
 
-1. In the {{site.data.keyword.cloud_notm}} console, go to **Manage** > **Access (IAM)** > **[Service IDs](/iam/serviceids){: external}** and click **Create**.
-
-1. Enter a name and description for your service ID, then click **Create**.
-
-1. From the service ID page, click **Assign access**.
-
-1. Select **{{site.data.keyword.instructlab_short}}** as the service.
-
-1. Within **Resources**, select **Specific resources** and choose your project.
-
-1. Within **Roles and actions**, select **Writer** as the service access role.
-
-   Platform access roles are not required for API access.
-   {: note}
-
-1. Review the access summary and click **Assign**.
-
-### Create an API key
-{: #embeddings-rag-create-api-key}
-
-Now that your service ID has access to your project, create a service ID API key.
-
-1. From the service ID page, click **API keys**.
-
-1. Click **Create** and enter a name for your API key.
-
-1. For leaked key handling, select **Disable the leaked key** to automatically disable the key if it's detected as leaked.
-
-1. Set an expiration date for the key. Regular key rotation is recommended for security.
-
-1. Click **Create**.
-
-1. Copy the API key and save it in a secure location. The key cannot be viewed again.
-
-## Get your project ID and API endpoint
-{: #embeddings-rag-project-id}
-{: step}
-
-Your project ID is required for all API requests.
-
-1. Go to [{{site.data.keyword.instructlab_short}} projects](https://cloud.ibm.com/inference/projects){: external}.
-
-1. Open your project.
-
-1. Copy your project ID and save it for the next steps.
-
-The base URL for all API requests in this tutorial takes the following form:
-
-
-```text
-https://us-east.rhai.ibm.com/v1/projects/<project_id>
-```
-{: codeblock}
-
-
-Replace `<project_id>` with the project ID you copied.
+For more information about the supported authentication methods, including how to use an IAM bearer token instead, see [Authenticating to the API](/docs/inference?topic=inference-inf-auth).
 
 ## Set environment variables
 {: #embeddings-rag-env}
 {: step}
 
-Set your endpoint and store your API key in a variable:
+The scripts in this tutorial read your API endpoint and API key from environment variables.
 
+1. Go to [{{site.data.keyword.instructlab_short}} projects](https://cloud.ibm.com/inference/projects){: external}, open your project, and copy your project ID.
 
-```sh
-export ENDPOINT="https://us-east.rhai.ibm.com/v1/projects/<project_id>"
-export API_KEY="<your-api-key>"
-```
-{: pre}
+1. Set the `ENDPOINT` and `API_KEY` environment variables:
 
+   
+   ```sh
+   export ENDPOINT="https://us-east.rhai.ibm.com/v1/projects/<project_id>"
+   export API_KEY="<your_api_key>"
+   ```
+   {: pre}
+   
 
-Replace `<project_id>` with your project ID and `<your-api-key>` with the API key you created earlier.
+   
+
+   Replace `<project_id>` with your project ID and `<your_api_key>` with your API key.
 
 Never hardcode credentials in source files. Use environment variables or a secrets manager such as [{{site.data.keyword.secrets-manager_full_notm}}](/docs/secrets-manager?topic=secrets-manager-getting-started){: external}.
 {: important}
-
-## Generate a bearer token
-{: #embeddings-rag-token}
-{: step}
-
-The API requires an IAM bearer token. Exchange your API key for an IAM bearer token by running the following command:
-
-
-```sh
-export AUTH=$(curl -s -X POST "https://iam.cloud.ibm.com/identity/token" \
-  -H "Content-Type: application/x-www-form-urlencoded" \
-  -d "grant_type=urn:ibm:params:oauth:grant-type:apikey" \
-  --data-urlencode "apikey=$API_KEY" \
-  | python3 -c "import sys,json; print(json.load(sys.stdin)['access_token'])")
-```
-{: pre}
-
-
-Verify the token was issued successfully. A valid token starts with `eyJ`:
-
-```sh
-echo $AUTH | cut -c1-4
-```
-{: pre}
-
-IAM tokens expire after 1 hour. Re-run the token exchange command if you receive a 401 error when running the script.
-{: note}
-
 
 ## Build the vector store
 {: #embeddings-rag-store}
@@ -191,11 +113,13 @@ IAM tokens expire after 1 hour. Re-run the token exchange command if you receive
 
 The vector store is an in-memory index that holds text alongside its embedding vector. The following Python implementation uses cosine similarity to find the entries most semantically similar to a query vector.
 
+Environment variables are set for the current terminal session only. Run the scripts in the same terminal session where you set the variables, or set the variables again in a new session.
+{: important}
+
 Create a file named `store.py` and add the following code:
 
 ```python
 import math
-
 
 def cosine_similarity(a: list[float], b: list[float]) -> float:
     """Return the cosine similarity between two vectors."""
@@ -205,7 +129,6 @@ def cosine_similarity(a: list[float], b: list[float]) -> float:
     if mag_a == 0 or mag_b == 0:
         return 0.0
     return dot / (mag_a * mag_b)
-
 
 class MemoryStore:
     """In-memory vector store with cosine similarity search."""
@@ -244,14 +167,12 @@ import os
 
 from openai import OpenAI
 
-
 def _client() -> OpenAI:
     """Return an OpenAI client pointed at the InstructLab endpoint."""
     return OpenAI(
-        api_key=os.environ["AUTH"],
+        api_key=os.environ["API_KEY"],
         base_url=f"{os.environ['ENDPOINT']}/inference/v1",
     )
-
 
 def embed_text(text: str) -> list[float]:
     """Call the embeddings endpoint and return the vector for the given text."""
@@ -262,12 +183,11 @@ def embed_text(text: str) -> list[float]:
     )
     return response.data[0].embedding
 
-
 def chat_complete(system_prompt: str, user_message: str, prefix: str = "") -> None:
     """Call the chat completions endpoint with streaming and print tokens as they arrive."""
     messages = []
     if system_prompt:
-        messages.append({"role": "system", "content": system_prompt})
+        messages.append({"role": "developer", "content": system_prompt})
     messages.append({"role": "user", "content": user_message})
 
     stream = _client().chat.completions.create(
@@ -285,7 +205,7 @@ def chat_complete(system_prompt: str, user_message: str, prefix: str = "") -> No
 ```
 {: codeblock}
 
-The `_client()` helper constructs an `OpenAI` instance pointed at the {{site.data.keyword.instructlab_short}} API using your `ENDPOINT` and `AUTH` environment variables. The `embed_text` function calls the embeddings endpoint with `encoding_format="float"` to ensure the response is returned as a plain float list. The `chat_complete` function calls the chat completions endpoint with streaming enabled, so tokens are printed to the terminal as they arrive.
+The `_client()` helper constructs an `OpenAI` instance pointed at the {{site.data.keyword.instructlab_short}} API using your `ENDPOINT` and `API_KEY` environment variables. The `embed_text` function calls the embeddings endpoint with `encoding_format="float"` to ensure the response is returned as a plain float list. The `chat_complete` function calls the chat completions endpoint with streaming enabled, so tokens are printed to the terminal as they arrive.
 
 ## Seed the memory store and run the demo
 {: #embeddings-rag-main}
@@ -322,7 +242,6 @@ QUESTIONS = [
 
 TOP_K = 3
 
-
 def build_system_prompt(entries: list[dict]) -> str:
     facts = "\n".join(f"{i + 1}. {e['text']}" for i, e in enumerate(entries))
     return (
@@ -331,10 +250,9 @@ def build_system_prompt(entries: list[dict]) -> str:
         f"Relevant facts:\n{facts}\n"
     )
 
-
 def main() -> None:
-    if not os.environ.get("ENDPOINT") or not os.environ.get("AUTH"):
-        print("ERROR: ENDPOINT and AUTH environment variables must be set.", file=sys.stderr)
+    if not os.environ.get("ENDPOINT") or not os.environ.get("API_KEY"):
+        print("ERROR: ENDPOINT and API_KEY environment variables must be set.", file=sys.stderr)
         sys.exit(1)
 
     # Seed the vector store.
@@ -363,7 +281,6 @@ def main() -> None:
         print()
         chat_complete(build_system_prompt(relevant), question, prefix="    ")
         print("\n" + "─" * 70)
-
 
 if __name__ == "__main__":
     main()
@@ -410,3 +327,5 @@ Now that you've built a complete RAG pipeline, here are some ways to extend it:
 * **Bring your own knowledge base** — Replace the `KNOWLEDGE` list in `main.py` with any list of strings: product documentation, support tickets, internal wikis, or domain-specific data.
 * **Persist the vector store** — Serialize the store's entries to disk (for example, as JSON) so you don't re-embed on every run.
 * **Tune retrieval** — Adjust `TOP_K` in `main.py` to retrieve more or fewer facts per query and observe the effect on response quality.
+
+For more information about the APIs in this tutorial, see [Creating embeddings](/docs/inference?topic=inference-inf-create-embeddings) and [Working with chat completions](/docs/inference?topic=inference-inf-chat-completions). To check which models are available in your project, see [Listing models](/docs/inference?topic=inference-inf-list-models).

@@ -2,9 +2,9 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-23"
+lastupdated: "2026-11-24"
 
-keywords: instructlab, ai, inference, chat completions, chatting
+keywords: ai, inference, chat completions, chatting
 
 subcollection: inference
 
@@ -35,9 +35,9 @@ Chat completions `/v1/chat/completions`
 
 * Create [a {{site.data.keyword.instructlab_short}} project](/docs/inference?topic=inference-project).
 
-* Make sure that you have the Writer role or greater on the {{site.data.keyword.instructlab_short}} service. For more information, see [Managing IAM access](/docs/inference?topic=inference-iam&interface=ui).
+* Make sure the API key you are using to authenticate has the Writer role or greater on the {{site.data.keyword.instructlab_short}} service. For more information, see [Managing IAM access](/docs/inference?topic=inference-iam).
 
-* [Authenticate to the API](/docs/inference?topic=inference-inf-auth).
+* Learn how to [authenticate to the API](/docs/inference?topic=inference-inf-auth).
 
 * Get your API endpoint. All API requests use the following base URL format:
 
@@ -76,18 +76,17 @@ The playground does not support embeddings. Use the API to [create embeddings](/
 
 1. Begin your chat session. You can customize your chat session with the following options:
 
-Model selection
-:   You can choose from a list of foundation models.
+   Model selection
+   :   You can choose from a list of foundation models.
 
-System prompt
-:   The system prompt instructs the model on how to conduct the dialog.
+   System prompt
+   :   The system prompt instructs the model on how to conduct the dialog.
 
-Inference settings
-:   Adjust the **Randomness**, **Repetition**, and **Response limits**.
+   Inference settings
+   :   Adjust the **Randomness**, **Repetition**, and **Response limits**.
 
-Chat history
-:   You can filter the chat history by **Model** or **Date range**.
-
+   Chat history
+   :   You can filter the chat history by **Model** or **Date range**.
 
 ## Generating a chat completion by using the API
 {: #inf-chat-generate}
@@ -103,7 +102,7 @@ curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/comple
  "messages": [
    {
      "role": "developer",
-     "content": "You are a helpful assistant"
+     "content": "You are a helpful assistant."
    },
    {
      "role": "user",

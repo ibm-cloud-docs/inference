@@ -2,10 +2,10 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-23"
+lastupdated: "2026-11-24"
 
 
-keywords: instructlab, sitemap
+keywords: sitemap
 subcollection: inference
 
 ---
@@ -154,15 +154,7 @@ subcollection: inference
 
 * [Set up API authentication](/docs/inference?topic=inference-embeddings-rag#embeddings-rag-auth)
 
-    * [Create a service ID and assign access](/docs/inference?topic=inference-embeddings-rag#embeddings-rag-create-service-id)
-
-    * [Create an API key](/docs/inference?topic=inference-embeddings-rag#embeddings-rag-create-api-key)
-
-* [Get your project ID and API endpoint](/docs/inference?topic=inference-embeddings-rag#embeddings-rag-project-id)
-
 * [Set environment variables](/docs/inference?topic=inference-embeddings-rag#embeddings-rag-env)
-
-* [Generate a bearer token](/docs/inference?topic=inference-embeddings-rag#embeddings-rag-token)
 
 * [Build the vector store](/docs/inference?topic=inference-embeddings-rag#embeddings-rag-store)
 
@@ -179,15 +171,35 @@ subcollection: inference
 
 [Creating an Inference project](/docs/inference?topic=inference-project#project)
 
-* [Creating projects in the console for {{site.data.keyword.short_name}}](/docs/inference?topic=inference-project&interface=ui#project-create-ui)
+* [Before you begin](/docs/inference?topic=inference-project#project-prereq)
 
-* [Creating projects from the CLI for {{site.data.keyword.short_name}}](/docs/inference?topic=inference-project&interface=cli#project-create-cli)
+* [Creating projects for {{site.data.keyword.short_name}} by using the console](/docs/inference?topic=inference-project&interface=ui#project-create-ui)
 
-* [What's next?](/docs/inference?topic=inference-project&interface=cli#whats-next-projects)
+* [Creating projects for {{site.data.keyword.short_name}} by using the CLI](/docs/inference?topic=inference-project&interface=cli#project-create-cli)
+
+* [Next steps](/docs/inference?topic=inference-project&interface=cli#whats-next-projects)
+
+[Creating a service ID API key](/docs/inference?topic=inference-inf-create-api-key#inf-create-api-key)
+
+* [Before you begin](/docs/inference?topic=inference-inf-create-api-key#inf-create-api-key-prereqs)
+
+* [Creating a service ID and API key from your project](/docs/inference?topic=inference-inf-create-api-key&interface=ui#inf-create-api-key-project-ui)
+
+* [Creating a service ID and API key in Identity and Access Management (IAM)](/docs/inference?topic=inference-inf-create-api-key&interface=ui#inf-create-api-key-iam)
+
+    * [Creating a service ID and assigning access in IAM](/docs/inference?topic=inference-inf-create-api-key&interface=ui#inf-create-api-key-sid-iam)
+
+    * [Creating a service ID API key in IAM](/docs/inference?topic=inference-inf-create-api-key&interface=ui#inf-create-api-key-key-iam)
+
+* [Creating a service ID and API key by using the CLI](/docs/inference?topic=inference-inf-create-api-key&interface=cli#inf-create-api-key-cli-steps)
+
+* [Creating a service ID and API key by using the API](/docs/inference?topic=inference-inf-create-api-key&interface=api#inf-create-api-key-api)
+
+* [Next steps](/docs/inference?topic=inference-inf-create-api-key&interface=api#inf-create-api-key-next-steps)
 
 [Assigning access](/docs/inference?topic=inference-iam#iam)
 
-* [Assigning access to {{site.data.keyword.short_name}} by using the console](/docs/inference?topic=inference-iam&interface=ui#assign-access)
+* [Assigning access by using the console](/docs/inference?topic=inference-iam&interface=ui#assign-access)
 
     * [Assigning access to resources in the console](/docs/inference?topic=inference-iam&interface=ui#iam-include-access-resources-console)
 
@@ -195,13 +207,19 @@ subcollection: inference
 
     * [Assigning access to manage a resource group](/docs/inference?topic=inference-iam&interface=ui#iam-include-access-to-resource-group)
 
-* [Assigning access to {{site.data.keyword.short_name}} by using the CLI](/docs/inference?topic=inference-iam&interface=cli#assign-access-cli)
+* [Assigning access by using the CLI](/docs/inference?topic=inference-iam&interface=cli#assign-access-cli)
 
-* [Assigning access to {{site.data.keyword.short_name}} by using the API](/docs/inference?topic=inference-iam&interface=api#assign-access-api)
+    * [Example commands for service IDs](/docs/inference?topic=inference-iam&interface=cli#example-commands-service-ids)
+
+    * [Example commands for users](/docs/inference?topic=inference-iam&interface=cli#example-commands-users)
+
+* [Assigning access by using the API](/docs/inference?topic=inference-iam&interface=api#assign-access-api)
 
     * [Assigning access to resources by using the API](/docs/inference?topic=inference-iam&interface=api#iam-include-access-resources-api)
 
     * [Assigning access within a resource group by using the API](/docs/inference?topic=inference-iam&interface=api#iam-include-access-resourcegroups-api)
+
+* [Next steps](/docs/inference?topic=inference-iam&interface=api#whats-next-iam)
 
 [Enabling notifications](/docs/inference?topic=inference-event-notifications-events#event-notifications-events)
 
@@ -222,9 +240,13 @@ subcollection: inference
 
 * [Before you begin](/docs/inference?topic=inference-inf-auth#inf-auth-prereqs)
 
-* [Authenticating by using a bearer token](/docs/inference?topic=inference-inf-auth#inf-auth-token)
-
 * [Authenticating by using an API key](/docs/inference?topic=inference-inf-auth#inf-auth-apikey)
+
+    * [Authenticating by using a service ID API key](/docs/inference?topic=inference-inf-auth#inf-auth-apikey-sid)
+
+    * [Authenticating by using a user API key](/docs/inference?topic=inference-inf-auth#inf-auth-apikey-user)
+
+* [Authenticating by using a bearer token](/docs/inference?topic=inference-inf-auth#inf-auth-token)
 
 [Listing models](/docs/inference?topic=inference-inf-list-models#inf-list-models)
 

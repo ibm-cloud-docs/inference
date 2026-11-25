@@ -2,9 +2,9 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-11-09"
+lastupdated: "2026-11-24"
 
-keywords: instructlab, about, how it works, billing
+keywords: about, how it works, billing
 
 subcollection: inference
 
@@ -16,12 +16,10 @@ subcollection: inference
 # About {{site.data.keyword.instructlab_full_notm}}
 {: #about}
 
-{{site.data.keyword.instructlab_full}} is a business-ready, private, and secure generative AI solution powered by Red Hat OpenShift AI. {{site.data.keyword.instructlab_short}} inference capabilities for interacting with foundation models.
+{{site.data.keyword.instructlab_full}} is a business-ready, private, and secure generative AI solution powered by Red Hat OpenShift AI. {{site.data.keyword.instructlab_short}} provides inference capabilities for interacting with foundation models.
 {: shortdesc}
 
 With inference, you can immediately start using foundation models through production-ready APIs to build AI-powered applications, test model behavior, and integrate conversational AI capabilities into your workflows. Whether you're prototyping a chatbot, building an AI assistant, or adding natural language understanding to your application, inference provides immediate access to foundation models without the complexity of model hosting.
-
-[Learn more about {{site.data.keyword.instructlab_short}}](https://www.redhat.com/en/topics/ai/what-is-instructlab#red-hat-enterprise-linux-ai){: external}.
 
 ## What are large language models?
 {: #llm}

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024, 2026
-lastupdated: "2026-11-11"
+  years: 2025, 2026
+lastupdated: "2026-12-02"
 
 keywords: release notes
 
@@ -23,6 +23,8 @@ Use the release notes to learn about the latest changes to the documentation tha
 
 Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, security bulletins, or maintenance notifications? See [{{site.data.keyword.cloud_notm}} status](https://cloud.ibm.com/status?selected=status).
 {: tip}
+
+
 
 ## October 2026
 {: #oct26}

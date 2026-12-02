@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-12-02"
 
 keywords: inference, chat completions
 
@@ -133,11 +133,11 @@ print(models)
 
 The response shows you all the models you can use, along with information about their capabilities. You can experiment with different models to find the one that best fits your use case.
 
-## Generate your first chat completion
+## Generate your first model response
 {: #generate-completion}
 {: step}
 
-Now, send a message to the model and receive an AI-generated response.
+Now, send a message to the model and receive an AI-generated response. 
 
 Make the following API call, replacing `<project_id>` with your project ID and `<api_key>` with your service ID API key:
 
@@ -220,4 +220,4 @@ Now that you've successfully started using inference, here's what you can do nex
 
 * [Learn more about listing models](/docs/inference?topic=inference-inf-list-models&interface=ui) to view the models that are available in your project and get details about a specific model.
 
-* Explore the [OpenAI Chat Completion API](https://developers.openai.com/api/reference/resources/chat){: external} documentation for complete API reference.
+* Explore the [OpenAI Chat Completions API](https://developers.openai.com/api/reference/resources/chat){: external}  documentation for complete API reference.

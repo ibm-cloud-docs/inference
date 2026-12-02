@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-12-02"
 
 
 keywords: sitemap
@@ -37,7 +37,7 @@ subcollection: inference
 
 * [Explore available models](/docs/inference?topic=inference-getting-started#explore-models)
 
-* [Generate your first chat completion](/docs/inference?topic=inference-getting-started#generate-completion)
+* [Generate your first model response](/docs/inference?topic=inference-getting-started#generate-completion)
 
     * [Understanding the request](/docs/inference?topic=inference-getting-started#understand-request)
 

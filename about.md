@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-03"
 
 keywords: about, how it works, billing
 
@@ -50,9 +50,6 @@ Interactive testing
 :   Experiment with different models and prompts in the console playground before integrating them into your applications.
 
 For more information about inference, see [AI inference, simplified and explained](https://www.ibm.com/think/topics/ai-inference){: external}.
-
-For more information about how to inference, see [Working with chat completions](/docs/inference?topic=inference-inf-chat-completions&interface=ui).
-
 
 ### How inference works
 {: #how-inference-works}

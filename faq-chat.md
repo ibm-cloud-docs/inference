@@ -3,9 +3,9 @@
 copyright:
   years: 2025, 2026
 
-lastupdated: "2026-10-23"
+lastupdated: "2026-12-03"
 
-keywords: red hat ai, chat, chat completions, faq
+keywords: red hat ai, chat, chat completions, faq, messages api, anthropic, openai
 
 subcollection: inference
 
@@ -42,5 +42,7 @@ Getting started with chat completions is straightforward. First, create a {{site
 {: faq}
 
 Yes, you can customize model behavior by using system prompts (developer messages) to instruct the model on how to behave, adjusting parameters like temperature to control randomness, setting maximum token limits for responses, and managing conversation history by including previous messages in your requests. This flexibility allows you to tailor the model's responses to your specific use case without needing to train a custom model.
+
+
 
 <!--</qna:faq-chat>-->

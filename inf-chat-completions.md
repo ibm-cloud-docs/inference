@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-03"
 
 keywords: ai, inference, chat completions, chatting
 
@@ -13,7 +13,7 @@ subcollection: inference
 {{site.data.keyword.attribute-definition-list}}
 
 
-# Working with chat completions
+# Working with the Chat Completions API
 {: #inf-chat-completions}
 
 The OpenAI-compatible Chat Completions API allows you to send messages to a foundation model and receive AI-generated responses. Use it to build conversational experiences, get answers to questions, generate content, or process natural language inputs. You can control the conversation flow by providing system prompts that define the model's behavior and maintain message history for context-aware interactions.

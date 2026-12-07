@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-25"
+lastupdated: "2026-12-07"
 
 keywords: ai, embeddings, text embeddings, rag, retrieval-augmented generation, vector store, cosine similarity, chat completions
 
@@ -92,15 +92,11 @@ The scripts in this tutorial read your API endpoint and API key from environment
 
 1. Set the `ENDPOINT` and `API_KEY` environment variables:
 
-   
    ```sh
    export ENDPOINT="https://us-east.rhai.ibm.com/v1/projects/<project_id>"
    export API_KEY="<your_api_key>"
    ```
    {: pre}
-   
-
-   
 
    Replace `<project_id>` with your project ID and `<your_api_key>` with your API key.
 

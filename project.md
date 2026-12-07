@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-25"
+lastupdated: "2026-12-07"
 
 keywords: ai, project
 
@@ -32,11 +32,7 @@ Complete the following steps to create an {{site.data.keyword.short_name}} proje
 {: #project-create-ui}
 {: ui}
 
-
 1. Navigate to [{{site.data.keyword.short_name}} in the console](https://cloud.ibm.com/inference/overview).
-
-
-
 
 1. Click **Create project**.
 
@@ -63,14 +59,10 @@ After your project is created, the project details page is shown.
 
 1. Log in to your {{site.data.keyword.cloud_notm}} account from the CLI.
 
-    
-
     ```sh
     ibmcloud login -r us-east
     ```
     {: pre}
-
-    
 
 1. If you have more than one account, you are prompted to select which account to use. Follow the prompts or use the target command to select your {{site.data.keyword.cloud_notm}} account.
 

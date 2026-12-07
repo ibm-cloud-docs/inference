@@ -45,13 +45,10 @@ To generate model responses by using the Anthropic-compatible Messages API inste
 
 * Get your API endpoint. All API requests use the following base URL format:
 
-   
    ```text
    https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference
    ```
    {: codeblock}
-
-   
 
    Replace `<project_id>` with your project ID. To find it, go to [{{site.data.keyword.instructlab_short}} projects](/inference/projects) and open your project.
 
@@ -99,7 +96,6 @@ The playground does not support embeddings. Use the API to [create embeddings](/
 The following example shows how to generate a chat completion. For a complete list of the available parameters, see [OpenAI Chat Completion](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create){: external}.
 
 
-
 ```bash
 curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/completions -H "Content-Type: application/json" -H "Authorization: Bearer <api_key_or_bearer_token>" -d '{
  "model": "granite-4-0-h-small",
@@ -138,9 +134,6 @@ print(completion.choices[0].message)
 {: codeblock}
 {: python}
 
-
-
-
 ## Getting a chat completion by ID by using the API
 {: #inf-chat-get-completion}
 {: api}
@@ -148,8 +141,6 @@ print(completion.choices[0].message)
 Retrieving a specific chat completion by ID is useful for auditing, debugging, or analyzing past interactions.
 
 The following example shows how to get a chat completion by its ID. For a complete list of the available parameters, see [Get Chat Completion](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/retrieve){: external}.
-
-
 
 ```bash
 curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/completions/<completion_id>' \
@@ -171,8 +162,6 @@ print(completion)
 {: codeblock}
 {: python}
 
-
-
 ## Listing chat completions by using the API
 {: #inf-chat-list}
 {: api}
@@ -180,8 +169,6 @@ print(completion)
 Listing chat completions provides an overview of all your inference activity, so you can monitor usage patterns, track costs, and analyze how your application is interacting with foundation models. This is particularly valuable for understanding user behavior, identifying popular use cases, and optimizing your AI integration strategy.
 
 The following example shows how to list chat completions. For a complete list of the available parameters, see [List Chat Completions](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/list){: external}.
-
-
 
 ```sh
 curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/completions' \
@@ -203,8 +190,6 @@ print(completions)
 {: codeblock}
 {: python}
 
-
-
 ## Deleting a chat completion by using the API
 {: #inf-chat-delete}
 {: api}
@@ -212,8 +197,6 @@ print(completions)
 Deleting chat completions helps you clean up test data and comply with privacy requirements.
 
 The following example shows how to delete a chat completion. For a complete list of the available parameters, see [Delete chat completion](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/delete){: external}.
-
-
 
 ```bash
 curl -X DELETE https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/completions/<completion_id> \

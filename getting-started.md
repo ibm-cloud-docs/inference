@@ -69,13 +69,10 @@ Your project ID is required for all API requests.
 
 All API requests use the following base URL format:
 
-
 ```text
 https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference
 ```
 {: codeblock}
-
-
 
 Replace `<project_id>` with your project ID.
 
@@ -106,8 +103,6 @@ Different foundation models have different strengths, so it's important to revie
 
 Make the following API call to list all the available models. Replace `<project_id>` with your project ID and `<api_key>` with your service ID API key:
 
-
-
 ```bash
 curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/models' \
   -H 'Accept: application/json' \
@@ -129,8 +124,6 @@ print(models)
 {: codeblock}
 {: python}
 
-
-
 The response shows you all the models you can use, along with information about their capabilities. You can experiment with different models to find the one that best fits your use case.
 
 ## Generate your first model response
@@ -140,8 +133,6 @@ The response shows you all the models you can use, along with information about 
 Now, send a message to the model and receive an AI-generated response. This step uses the OpenAI-compatible Chat Completions API. To use the Anthropic-compatible Messages API instead, see [Working with the Messages API](/docs/inference?topic=inference-inf-messages).
 
 Make the following API call, replacing `<project_id>` with your project ID and `<api_key>` with your service ID API key:
-
-
 
 ```bash
 curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/chat/completions \
@@ -183,9 +174,6 @@ print(completion.choices[0].message)
 ```
 {: codeblock}
 {: python}
-
-
-
 
 You should receive a response from the model introducing itself.
 

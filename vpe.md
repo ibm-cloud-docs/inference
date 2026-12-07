@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-23"
+lastupdated: "2026-12-07"
 
 keywords: ai, vpe, virtual private endpoint, private endpoint, endpoint gateway, VPC, private network
 
@@ -43,14 +43,10 @@ When you use the private endpoint, send your API requests to the private hostnam
 
 If you create the endpoint gateway by using the CLI or API, you must specify the [Cloud Resource Name (CRN)](/docs/account?topic=account-crn) of the {{site.data.keyword.instructlab_short}} endpoint. The following table lists the private hostname and CRN for the supported region.
 
-
-
 | Region | Private hostname | CRN |
 |--------|------------------|---------------------------|
 | `us-east` | `private.us-east.rhai.ibm.com` | `crn:v1:bluemix:public:instructlab:us-east:::endpoint:private.us-east.rhai.ibm.com` |
 {: caption="Region, private hostname, and CRN for connecting to {{site.data.keyword.instructlab_short}} over the private network" caption-side="bottom"}
-
-
 
 ## Configuring an endpoint gateway
 {: #vpe-setup}
@@ -75,28 +71,20 @@ To confirm that your VPC reaches {{site.data.keyword.instructlab_short}} over th
 
 1. Resolve the private hostname.
 
-   
-
    ```sh
    dig private.us-east.rhai.ibm.com
    ```
    {: pre}
 
-   
-
    The hostname must resolve to the reserved IP address of your endpoint gateway. If it resolves to a different address, see [Why doesn't the private hostname resolve to my endpoint gateway?](/docs/inference?topic=inference-troubleshoot-vpe-hostname).
 
 1. Send a request to the private endpoint. For example, list the models in your project. Replace `<project_id>` with your project ID and `<api_key_or_bearer_token>` with a valid API key or bearer token. For more information, see [Authenticating to the API](/docs/inference?topic=inference-inf-auth).
-
-   
 
    ```sh
    curl -L 'https://private.us-east.rhai.ibm.com/v1/projects/<project_id>/inference/models' \
    -H 'Accept: application/json' -H "Authorization: Bearer <api_key_or_bearer_token>"
    ```
    {: pre}
-
-   
 
    A successful request returns the list of models that are available in your project.
 
@@ -105,18 +93,12 @@ To confirm that your VPC reaches {{site.data.keyword.instructlab_short}} over th
 
 The private endpoint serves the same API as the public endpoint. The request paths, request bodies, and authentication are the same. Only the hostname is different. To use the private endpoint with your applications, replace the public hostname with the private hostname in your base URL.
 
-
-
 ```text
 https://private.us-east.rhai.ibm.com/v1/projects/<project_id>/inference
 ```
 {: codeblock}
 
-
-
 The following example shows how to set the private base URL when you use the OpenAI Python client.
-
-
 
 ```python
 from openai import OpenAI
@@ -129,8 +111,6 @@ models = client.models.list()
 print(models)
 ```
 {: codeblock}
-
-
 
 For more examples of working with the API, see [Working with chat completions](/docs/inference?topic=inference-inf-chat-completions) and [Creating embeddings](/docs/inference?topic=inference-inf-create-embeddings).
 

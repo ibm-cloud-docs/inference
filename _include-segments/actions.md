@@ -26,7 +26,8 @@
 | Actions and events | Description | Roles |
 | --- | --- | --- |
 | `instructlab.dashboard.view` | View {{site.data.keyword.instructlab_short}} dashboards. | Operator, Administrator, Editor |
-| `instructlab.inference.create` | Generate an OpenAI-compatible chat completion for the given messages by using the specified model. | Manager, Writer |
+| `instructlab.inference.create` | Generate a model response by using the OpenAI Chat Completions API. | Manager, Writer |
+| `instructlab.inference-messages.create` | Generate a model response by using the Anthropic Messages API. | Manager, Writer |
 | `instructlab.inference.read` | Describe a chat completion by its ID. | Manager, Reader, Writer |
 | `instructlab.inference.list` | List chat completions. | Manager, Reader, Writer |
 | `instructlab.inference-model.read` | Get a model by its identifier. | Manager, Reader, Writer |

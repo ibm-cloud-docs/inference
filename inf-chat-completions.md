@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-12-07"
 
 keywords: ai, inference, chat completions, chatting
 
@@ -13,10 +13,10 @@ subcollection: inference
 {{site.data.keyword.attribute-definition-list}}
 
 
-# Working with chat completions
+# Working with the Chat Completions API
 {: #inf-chat-completions}
 
-Chat completions are the core of inference. They allow you to send messages to a foundation model and receive AI-generated responses. This is how you build conversational experiences, get answers to questions, generate content, or process natural language inputs. You can control the conversation flow by providing system prompts that define the model's behavior and maintain message history for context-aware interactions.
+The OpenAI-compatible Chat Completions API allows you to send messages to a foundation model and receive AI-generated responses. Use it to build conversational experiences, get answers to questions, generate content, or process natural language inputs. You can control the conversation flow by providing system prompts that define the model's behavior and maintain message history for context-aware interactions.
 {: shortdesc}
 
 The following APIs are supported for chat completions:
@@ -26,6 +26,10 @@ Chat completions `/v1/chat/completions`
 :   Get - [OpenAI documentation](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/retrieve){: external}
 :   List - [OpenAI documentation](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/list){: external}
 :   Delete - [OpenAI documentation](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/delete){: external}
+
+
+To generate model responses by using the Anthropic-compatible Messages API instead, see [Working with the Messages API](/docs/inference?topic=inference-inf-messages).
+{: tip}
 
 ## Before you begin
 {: #inf-chat-completions-prereqs-api}

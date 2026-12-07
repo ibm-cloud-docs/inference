@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-07"
 
 
 keywords: sitemap
@@ -72,6 +72,12 @@ subcollection: inference
 
 
 [Release notes](/docs/inference?topic=inference-release-notes#release-notes)
+
+* [December 2026](/docs/inference?topic=inference-release-notes#Dec26)
+
+    * [02 December 2026](/docs/inference?topic=inference-release-notes#02dec26)
+
+        * Anthropic-compatible Messages API
 
 * [October 2026](/docs/inference?topic=inference-release-notes#oct26)
 
@@ -260,6 +266,11 @@ subcollection: inference
 
 * [Getting a model by ID by using the API](/docs/inference?topic=inference-inf-list-models&interface=api#inf-get-model)
 
+
+### Using chat models
+{: #sitemap_using_chat_models}
+
+
 [Working with chat completions](/docs/inference?topic=inference-inf-chat-completions#inf-chat-completions)
 
 * [Before you begin](/docs/inference?topic=inference-inf-chat-completions&interface=api#inf-chat-completions-prereqs-api)
@@ -275,6 +286,18 @@ subcollection: inference
 * [Listing chat completions by using the API](/docs/inference?topic=inference-inf-chat-completions&interface=api#inf-chat-list)
 
 * [Deleting a chat completion by using the API](/docs/inference?topic=inference-inf-chat-completions&interface=api#inf-chat-delete)
+
+[Working with messages](/docs/inference?topic=inference-inf-messages#inf-messages)
+
+* [Before you begin](/docs/inference?topic=inference-inf-messages#inf-messages-prereqs)
+
+* [Generating a message response by using the API](/docs/inference?topic=inference-inf-messages#inf-messages-generate)
+
+* [Streaming message responses](/docs/inference?topic=inference-inf-messages#inf-messages-streaming)
+
+* [Using client-defined tools](/docs/inference?topic=inference-inf-messages#inf-messages-tools)
+
+* [Unsupported features and error handling](/docs/inference?topic=inference-inf-messages#inf-messages-limitations)
 
 [Creating embeddings](/docs/inference?topic=inference-inf-create-embeddings#inf-create-embeddings)
 
@@ -455,6 +478,15 @@ subcollection: inference
 [Why does my embeddings request fail with an HTTP 400 Bad Request error?](/docs/inference?topic=inference-ts-embeddings-exceed-limit#ts-embeddings-exceed-limit)
 
 
+## Troubleshooting the Messages API
+{: #sitemap_troubleshooting_the_messages_api}
+
+
+[Why does my Messages API request with an image fail?](/docs/inference?topic=inference-ts-messages-image-blocks#ts-messages-image-blocks)
+
+[Why does my Messages API request with a server-side tool fail?](/docs/inference?topic=inference-ts-messages-server-tools#ts-messages-server-tools)
+
+
 ## FAQs
 {: #sitemap_faqs}
 
@@ -476,6 +508,8 @@ subcollection: inference
 * [What models are available for chat completions?](/docs/inference?topic=inference-faq-chat#faq-chat-models)
 
 * [Can I customize model behavior?](/docs/inference?topic=inference-faq-chat#faq-chat-customize)
+
+* [Which API should I use to chat with a model?](/docs/inference?topic=inference-faq-chat#faq-chat-which-api)
 
 [FAQ about embeddings](/docs/inference?topic=inference-faq-embeddings#faq-embeddings)
 

@@ -46,8 +46,13 @@ toc:
             navtitle: Authenticating to the API
           - topic: inf-list-models.md
             navtitle: Listing models
-          - topic: inf-chat-completions.md
-            navtitle: Working with chat completions
+          - topicgroup:
+              label: Using chat models
+              topics:
+              - topic: inf-chat-completions.md
+                navtitle: Working with chat completions
+              - topic: inf-messages.md
+                navtitle: Working with messages
           - topic: inf-embeddings.md
             navtitle: Creating embeddings
           - topic: inference-non-openai.md
@@ -104,6 +109,13 @@ toc:
           topics:
           - topic: ts-embeddings-exceed-limit.md
             navtitle: "Why does my embeddings request fail with an HTTP 400 Bad Request error?"
+      - topicgroup:
+          label: Troubleshooting the Messages API
+          topics:
+          - topic: ts-messages-image-blocks.md
+            navtitle: "Why does my Messages API request with an image fail?"
+          - topic: ts-messages-server-tools.md
+            navtitle: "Why does my Messages API request with a server-side tool fail?"
       - topicgroup:
           label: FAQs
           topics:

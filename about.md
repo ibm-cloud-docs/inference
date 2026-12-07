@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-07"
 
 keywords: about, how it works, billing
 
@@ -33,7 +33,7 @@ For a more detailed explanation of LLMs and how they work, see [What are LLMs?](
 ## What is inference?
 {: #inference}
 
-Inference is the process of using a trained AI model to generate responses, make predictions, or process inputs. {{site.data.keyword.instructlab_short}} provides immediate access to foundation models through industry-standard OpenAI-compatible Chat Completions APIs. This eliminates the complexity of deploying and scaling AI models, allowing you to focus on creating value for your users.
+Inference is the process of using a trained AI model to generate responses, make predictions, or process inputs. {{site.data.keyword.instructlab_short}} provides immediate access to foundation models through industry-standard OpenAI-compatible Chat Completions and Anthropic-compatible Messages APIs. This eliminates the complexity of deploying and scaling AI models, allowing you to focus on creating value for your users.
 
 Inference solves the challenge of integrating AI capabilities into your applications by providing:
 
@@ -63,12 +63,12 @@ Step 2. Select a model
 :   Choose from available foundation models based on your use case requirements, such as response quality, speed, or cost considerations.
 
 Step 3. Send requests
-:   Use industry-standard OpenAI APIs to send messages to the model and receive AI-generated responses. You can customize model behavior with system prompts and adjust parameters like randomness and response limits.
+:   Use industry-standard OpenAI or Anthropic APIs to send messages to the model and receive AI-generated responses. You can customize model behavior with system prompts and adjust parameters like randomness and response limits.
 
 Step 4. Integrate responses
 :   Incorporate the model's responses into your application workflows, whether for conversational interfaces, content generation, or natural language processing tasks.
 
-You can test and refine your interactions in the console playground before integrating them into production applications. For detailed examples, see [Working with chat completions](/docs/inference?topic=inference-inf-chat-completions&interface=ui).
+You can test and refine your interactions in the console playground before integrating them into production applications. For detailed examples, see [Working with the Chat Completions API](/docs/inference?topic=inference-inf-chat-completions&interface=ui) and [Working with the Messages API](/docs/inference?topic=inference-inf-messages). For more information on deciding between the two APIs, see [Which API should I use to chat with a model?](/docs/inference?topic=inference-faq-chat#faq-chat-which-api).
 
 ## What is embedding?
 {: #embedding}

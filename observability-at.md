@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-07"
 
 keywords:
 
@@ -67,6 +67,7 @@ The following table lists the activity tracking events that are generated when y
 | `instructlab.inference-model.read`                                | An event is generated when you get a model by its identifier. |
 | `instructlab.inference-model.list`                                | An event is generated when you list models using the OpenAI API. |
 | `instructlab.inference.create`                                | An event is generated when you generate a model response by using the OpenAI Chat Completions API. |
+| `instructlab.inference-messages.create`                       | An event is generated when you generate a model response by using the Anthropic Messages API. |
 | `instructlab.inference.read`                                | An event is generated when you describe a chat completion by its ID. |
 | `instructlab.inference.list`                                | An event is generated when you list chat completions. |
 | `instructlab.inference.delete`                                | An event is generated when you delete a stored chat completion. |
@@ -111,6 +112,7 @@ The following tables list actions and events along with the roles in {{site.data
 | --- | --- | --- |
 | `instructlab.dashboard.view` | View {{site.data.keyword.instructlab_short}} dashboards. | Operator, Administrator, Editor |
 | `instructlab.inference.create` | Generate a model response by using the OpenAI Chat Completions API. | Manager, Writer |
+| `instructlab.inference-messages.create` | Generate a model response by using the Anthropic Messages API. | Manager, Writer |
 | `instructlab.inference.read` | Describe a chat completion by its ID. | Manager, Reader, Writer |
 | `instructlab.inference.list` | List chat completions. | Manager, Reader, Writer |
 | `instructlab.inference-model.read` | Get a model by its identifier. | Manager, Reader, Writer |

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-07"
 
 keywords: ai, inference, chat completions, chatting
 
@@ -28,6 +28,8 @@ Chat completions `/v1/chat/completions`
 :   Delete - [OpenAI documentation](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/delete){: external}
 
 
+To generate model responses by using the Anthropic-compatible Messages API instead, see [Working with the Messages API](/docs/inference?topic=inference-inf-messages).
+{: tip}
 
 ## Before you begin
 {: #inf-chat-completions-prereqs-api}

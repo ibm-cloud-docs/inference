@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-12-07"
 
 keywords: litellm, openai, api translation, proxy
 
@@ -62,7 +62,7 @@ Install LiteLLM proxy, create a directory to store your configuration file, and 
     ```
     {: pre}
 
-1. In that directory, create a file named `config.yaml`. In the file, list each {{site.data.keyword.instructlab_short}} model that you want to make available through the proxy. Use the `custom_openai/` prefix in the `model` field and set `drop_params: true` so that unsupported parameters do not cause errors. 
+1. In that directory, create a file named `config.yaml`. In the file, list each {{site.data.keyword.instructlab_short}} model that you want to make available through the proxy. Use the `custom_openai/` prefix in the `model` field and set `drop_params: true` so that unsupported parameters do not cause errors.
 
     Replace `<project_id>` and `<api_key>` with your project ID and API key.
 
@@ -83,8 +83,6 @@ Install LiteLLM proxy, create a directory to store your configuration file, and 
           drop_params: true
     ```
     {: codeblock}
-
-
 
     Add or remove model entries as needed. For a full list of available models, see the model catalog in the [{{site.data.keyword.instructlab_short}} service](/inference/overview){: external}.
 

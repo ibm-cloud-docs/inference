@@ -50,8 +50,6 @@ The Messages API does not store conversation history between calls. Clients must
 
 The following example shows how to generate a message response with curl and the Anthropic Python SDK:
 
-
-
 ```sh
 curl -X POST "https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/messages" \
   -H "Authorization: Bearer <bearer_token>" \
@@ -92,9 +90,6 @@ print(message.content[0].text)
 ```
 {: codeblock}
 {: python}
-
-
-
 
 The response includes the message ID, role, generated content blocks, stop reason, usage metrics (`input_tokens` and `output_tokens`), and IBM metadata:
 
@@ -138,8 +133,6 @@ The event stream includes the following lifecycle events in order:
 
 The following example shows how to stream message responses:
 
-
-
 ```sh
 curl -X POST "https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/messages" \
   -H "Authorization: Bearer <bearer_token>" \
@@ -179,9 +172,6 @@ with client.messages.stream(
 ```
 {: codeblock}
 {: python}
-
-
-
 
 ## Using client-defined tools
 {: #inf-messages-tools}

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-25"
+lastupdated: "2026-12-07"
 
 keywords: ai, inference, authentication, bearer token, api key
 
@@ -35,16 +35,11 @@ You can authenticate directly with an {{site.data.keyword.cloud_notm}} API key b
 
 The following example shows how to pass an API key in an API request:
 
-
 ```bash
 curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/models \
   -H "Authorization: Bearer <api_key>"
 ```
 {: pre}
-
-
-
-
 
 Replace `<project_id>` with your project ID and `<api_key>` with your API key.
 

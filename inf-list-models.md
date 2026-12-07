@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-12-07"
 
 keywords: ai, inference, models, list models
 
@@ -43,13 +43,10 @@ Discover which foundation models are accessible in your project and understand t
 
 * Get your API endpoint. All API requests use the following base URL format:
 
-   
    ```text
    https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference
    ```
    {: codeblock}
-
-   
 
    Replace `<project_id>` with your project ID. To find it, go to [{{site.data.keyword.instructlab_short}} projects](/inference/projects) and open your project.
 
@@ -76,7 +73,6 @@ To check the models that are available in a project:
 The following example shows how to list models. For a complete list of the available parameters, see [OpenAI List Models](https://developers.openai.com/api/reference/resources/models/methods/list){: external}.
 
 
-
 ```bash
 curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/models' \
 -H 'Accept: application/json' -H "Authorization: Bearer <api_key_or_bearer_token>"
@@ -97,8 +93,6 @@ print(models)
 {: codeblock}
 {: python}
 
-
-
 If `supports_embeddings` is `true` in the model response, the model can be used to create embeddings.
 {: note}
 
@@ -109,8 +103,6 @@ If `supports_embeddings` is `true` in the model response, the model can be used 
 Retrieving detailed information about a specific model helps you understand its characteristics, capabilities, and limitations before using it in your application.
 
 The following example shows how to get a model by ID. For a complete list of the available parameters, see [Retrieve Model](https://developers.openai.com/api/reference/resources/models/methods/retrieve){: external}.
-
-
 
 ```bash
 curl -L 'https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/models/<model>' \
@@ -131,9 +123,6 @@ print(model)
 ```
 {: codeblock}
 {: python}
-
-
-
 
 If `supports_embeddings` is `true` in the model response, the model can be used to create embeddings.
 {: note}

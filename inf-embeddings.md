@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-24"
+lastupdated: "2026-12-07"
 
 keywords: ai, inference, embeddings, vectors
 
@@ -33,13 +33,10 @@ Embeddings convert text into numerical vectors that capture semantic meaning, en
 
 * Get your API endpoint. All API requests use the following base URL format:
 
-   
    ```text
    https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference
    ```
    {: codeblock}
-
-   
 
    Replace `<project_id>` with your project ID. To find it, go to [{{site.data.keyword.instructlab_short}} projects](/inference/projects) and open your project.
 
@@ -89,8 +86,6 @@ Configuring vector size
 {: #inf-create-embeddings-api}
 
 Use the embeddings API to convert one or more text inputs into vector representations. The following examples show how to create embeddings with the API by using cURL or the OpenAI Python client.
-
-
 
 ```bash
 curl https://us-east.rhai.ibm.com/v1/projects/<project_id>/inference/embeddings \

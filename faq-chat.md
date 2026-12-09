@@ -3,7 +3,7 @@
 copyright:
   years: 2025, 2026
 
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-09"
 
 keywords: red hat ai, chat, chat completions, faq, messages api, anthropic, openai
 
@@ -25,13 +25,13 @@ Frequently asked questions about chat models include questions about how to get 
 
 <!--<qna:faq-chat>-->
 
-## How do I get started with chat completions?
+## How do I get started with inference?
 {: #faq-chat-start}
 {: faq}
 
-Getting started with chat completions is straightforward. First, create a {{site.data.keyword.short_name}} project and obtain your project ID. Then, authenticate using either a bearer token or an {{site.data.keyword.cloud_notm}} API key. Finally, use the OpenAI-compatible APIs to send messages to foundation models and receive generated responses from AI. You can test and refine your interactions in the console playground before integrating them into production applications. For detailed instructions, see [Getting started with {{site.data.keyword.short_name}}](/docs/inference?topic=inference-getting-started).
+Getting started with inference is straightforward. First, create a {{site.data.keyword.short_name}} project and obtain your project ID. Then, authenticate using either a bearer token or an {{site.data.keyword.cloud_notm}} API key. Finally, use the OpenAI-compatible APIs or the Anthropic-compatible APIs to send messages to foundation models and receive generated responses from AI. You can test and refine your interactions in the console playground before integrating them into production applications. For detailed instructions, see [Getting started with {{site.data.keyword.short_name}}](/docs/inference?topic=inference-getting-started).
 
-## What models are available for chat completions?
+## What models are available for inference?
 {: #faq-chat-models}
 {: faq}
 
@@ -43,7 +43,7 @@ Getting started with chat completions is straightforward. First, create a {{site
 
 Yes, you can customize model behavior by using system prompts (developer messages) to instruct the model on how to behave, adjusting parameters like temperature to control randomness, setting maximum token limits for responses, and managing conversation history by including previous messages in your requests. This flexibility allows you to tailor the model's responses to your specific use case without needing to train a custom model.
 
-## Which API should I use to chat with a model?
+## Which API should I use to integrate models into my application?
 {: #faq-chat-which-api}
 {: faq}
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-09"
 
 keywords: about, how it works, billing
 
@@ -68,7 +68,7 @@ Step 3. Send requests
 Step 4. Integrate responses
 :   Incorporate the model's responses into your application workflows, whether for conversational interfaces, content generation, or natural language processing tasks.
 
-You can test and refine your interactions in the console playground before integrating them into production applications. For detailed examples, see [Working with the Chat Completions API](/docs/inference?topic=inference-inf-chat-completions&interface=ui) and [Working with the Messages API](/docs/inference?topic=inference-inf-messages). For more information on deciding between the two APIs, see [Which API should I use to chat with a model?](/docs/inference?topic=inference-faq-chat#faq-chat-which-api).
+You can test and refine your interactions in the console playground before integrating them into production applications. For detailed examples, see [Working with the Chat Completions API](/docs/inference?topic=inference-inf-chat-completions&interface=ui) and [Working with the Messages API](/docs/inference?topic=inference-inf-messages). For more information on deciding between the two APIs, see [Which API should I use to integrate models into my application?](/docs/inference?topic=inference-faq-chat#faq-chat-which-api).
 
 ## What is embedding?
 {: #embedding}
